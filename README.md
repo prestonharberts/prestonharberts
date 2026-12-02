@@ -1,6 +1,6 @@
 ### Hello, I'm Preston Harberts! 👋
 
-- 🎓 **Computer Science Student** at **Tennessee Tech University**  
+- 🎓 **B.S. in Computer Science** from **Tennessee Tech University**  
 - 🚀 Passionate about **learning, building, and exploring new ideas**  
 - 🌍 Always looking to **grow as a person** and **experience new things**  
 - 🤝 Excited to **collaborate on projects that make a real impact**  
